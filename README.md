@@ -1,16 +1,24 @@
-## Hi there 👋
+### hi, I'm Ami
 
-<!--
-**keamina/keamina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data analyst and web developer. Bilingual English / French (and Wolof).
+Based between New York and Dakar.
 
-Here are some ideas to get you started:
+Background: MSc in Data Science & Analytics and a BS in Soil Engineering
+from Georgia State University. Spent the last year and a half as an
+Engineer Analyst at a geotechnical firm in Chicago, working with Python,
+SQL, and lab data. Currently running Plume & Pixxel Studio on the side
+(plumepixxel.com), where I build bilingual websites for clients in
+Africa, Europe, and North America.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Comfortable with:
+- Python, SQL, pandas
+- JavaScript, React, Tailwind
+- Cloudflare Workers, Google Apps Script
+- Stripe & PayPal integrations
+- Data cleaning, reporting, visualization
+
+Currently looking for remote or hybrid work in data analytics,
+full-stack development, or bilingual technical roles. US work
+authorized.
+
+Say hi: amibambengue18@gmail.com · [linkedin](https://www.linkedin.com/in/ami-ba-mbengue) · [portfolio](https://plumepixxel.com)
